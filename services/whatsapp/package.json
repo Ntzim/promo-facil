@@ -1,0 +1,24 @@
+{
+  "name": "promofacil-whatsapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serviço interno de envio por WhatsApp via QR code (Baileys, NÃO oficial). Só envia para grupos da própria conta; não lê mensagens.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^5.9.0"
+  }
+}
