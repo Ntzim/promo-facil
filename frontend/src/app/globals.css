@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Tokens de design do PromoFacil: paleta neutra + uma cor de marca. Sem gradientes. */
+@theme {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-600: #1f5fd6;
+  --color-brand-700: #184bab;
+
+  --color-ink: #16181d;
+  --color-ink-muted: #5b6270;
+  --color-ink-faint: #9097a3;
+  --color-line: #e3e6eb;
+  --color-subtle: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-canvas: #fafbfc;
+
+  --color-danger-50: #fdf0ef;
+  --color-danger-200: #f5c6c2;
+  --color-danger-600: #c4382c;
+  --color-danger-700: #a12c22;
+  --color-danger-800: #85251d;
+
+  --color-ok-50: #edf8f1;
+  --color-ok-200: #bfe3cc;
+  --color-ok-800: #1e6b3d;
+
+  --color-warn-50: #fdf6e7;
+  --color-warn-200: #f2dca5;
+  --color-warn-800: #7a5410;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

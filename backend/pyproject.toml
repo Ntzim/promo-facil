@@ -1,0 +1,29 @@
+[project]
+name = "promofacil-api"
+version = "0.1.0"
+description = "API do PromoFacil — automação de marketing de afiliados"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: exige Postgres e Redis reais. Pulado sem PF_IT_DATABASE_URL, PF_IT_MIGRATIONS_DATABASE_URL e PF_IT_REDIS_URL.",
+    "stack: fumaça da stack em execução (API e n8n). Pulado sem PF_IT_API_URL e PF_IT_N8N_URL.",
+]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "BLE"]
+ignore = ["S101"]  # assert é permitido em testes
+
+[tool.ruff.lint.isort]
+# backend/alembic/ (scripts de migration) não é o pacote alembic.
+known-third-party = ["alembic"]
+known-first-party = ["app", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106"]
